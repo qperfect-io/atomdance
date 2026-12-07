@@ -1,0 +1,16 @@
+name: Feature request
+description: Something AtomDance should draw or do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What you would like
+      description: What you want to show or do, and why. A sketch or a figure you want to reproduce helps.
+    validations: { required: true }
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      multiple: true
+      options: [Rust, Python, Web, Player, Julia]
