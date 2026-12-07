@@ -16,6 +16,7 @@ lives in one repository per language.
 |----------|------------|---------|
 | Rust | [atomdance-rs](https://github.com/qperfect-io/atomdance-rs) | `cargo add atomdance` |
 | Python | [atomdance-python](https://github.com/qperfect-io/atomdance-python) | `pip install atomdance` |
+| JavaScript (browser) | [atomdance-web](https://github.com/qperfect-io/atomdance-web) | `npm install @qperfect/atomdance` |
 
 ## Issues and questions
 
