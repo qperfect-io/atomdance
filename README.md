@@ -18,6 +18,14 @@ lives in one repository per language.
 | Python | [atomdance-python](https://github.com/qperfect-io/atomdance-python) | `pip install atomdance` |
 | JavaScript (browser) | [atomdance-web](https://github.com/qperfect-io/atomdance-web) | `npm install @qperfect/atomdance` |
 
+Two players open saved scene files (`.adm`), from
+[atomdance-utils](https://github.com/qperfect-io/atomdance-utils):
+
+| Player | Install |
+|--------|---------|
+| Native window, with PNG, SVG and MP4 export | `cargo install atomdance-player` |
+| In the browser | `npm install @qperfect/atomdance-player` |
+
 ## Issues and questions
 
 Report bugs and ask for features in the
